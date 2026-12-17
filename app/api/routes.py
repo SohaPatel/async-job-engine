@@ -40,10 +40,6 @@ async def health():
     "/jobs",
     response_model=list[JobResponse]
 )
-@router.get(
-    "/jobs",
-    response_model=list[JobResponse]
-)
 async def get_jobs(
 
     limit: int = Query(
